@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — PropertyTrust</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-gray-50">
+  <header class="site-header shadow">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-6">
+        <a href="index.html" class="brand">
+          <img src="../img/logo.png" alt="logo" />
+          <strong>PropertyTrust</strong>
+        </a>
+        <div class="hidden md:flex items-center gap-3">
+          <div class="contact-pill">📞 6290171983</div>
+          <div class="contact-pill">📞 9062732833</div>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-4">
+        <a href="index.html" class="text-white/90 hover:text-white">Home</a>
+        <a href="gallery.html" class="text-white/90 hover:text-white">Gallery</a>
+        <a href="properties.html" class="text-white/90 hover:text-white">Properties</a>
+        <a href="about.html" class="text-white/90 hover:text-white">About</a>
+        <a href="contact.html" class="btn-primary px-4 py-2 rounded">Contact</a>
+      </nav>
+    </div>
+    <div class="max-w-6xl mx-auto px-6 py-2 flex items-center justify-end gap-3">
+      <a class="social-icon" href="mailto:propertytrustr@gmail.com" title="Email"><svg viewBox="0 0 24 24" fill="#D44638" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5L4 8V6l8 5 8-5v2z"/></svg></a>
+      <a class="social-icon" href="https://facebook.com" target="_blank" title="Facebook"><svg viewBox="0 0 24 24" fill="#1877F2" xmlns="http://www.w3.org/2000/svg"><path d="M22 12.07C22 6.48 17.52 2 11.93 2 6.34 2 1.86 6.48 1.86 12.07c0 4.99 3.66 9.12 8.44 9.88v-6.99H8.13v-2.89h3.17V9.05c0-3.13 1.86-4.85 4.71-4.85 1.37 0 2.8.25 2.8.25v3.07h-1.58c-1.56 0-2.04.97-2.04 1.96v2.35h3.47l-.56 2.89h-2.91v6.99c4.78-.76 8.44-4.89 8.44-9.88z"/></svg></a>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-6 py-12">
+    <h1 class="text-3xl font-bold">Contact Us</h1>
+    <p class="mt-2 text-gray-600">Send a message and we'll get back to you soon.</p>
+
+    <form id="contactForm" class="mt-6 bg-white p-6 rounded-lg shadow">
+      <div class="grid grid-cols-1 gap-4">
+        <input id="name" required placeholder="Your name" class="px-4 py-3 border rounded" />
+        <input id="email" type="email" required placeholder="Your email" class="px-4 py-3 border rounded" />
+        <input id="phone" placeholder="Phone (optional)" class="px-4 py-3 border rounded" />
+        <textarea id="message" rows="6" required placeholder="Your message" class="px-4 py-3 border rounded"></textarea>
+      </div>
+
+      <div class="mt-4 flex items-center justify-between">
+        <button type="submit" class="px-6 py-3 bg-indigo-600 text-white rounded-lg">Send Message</button>
+        <div id="status" class="text-sm text-gray-600"></div>
+      </div>
+    </form>
+
+    <p class="mt-6 text-xs text-gray-500">Note: This demo uses placeholder (dummy) SMTP credentials. Replace them with working credentials or a server-side endpoint to actually deliver messages to your mailbox.</p>
+  </main>
+
+  <script src="https://smtpjs.com/v3/smtp.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/lightbox.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

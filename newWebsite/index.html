@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PropertyTrust Realty — Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <header class="site-header shadow">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-6">
+        <a href="index.html" class="brand">
+          <img src="../img/logo.png" alt="logo" />
+          <strong>PropertyTrust</strong>
+        </a>
+        <div class="hidden md:flex items-center gap-3">
+          <div class="contact-pill">📞 6290171983</div>
+          <div class="contact-pill">📞 9062732833</div>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-4">
+        <a href="index.html" class="text-white/90 hover:text-white">Home</a>
+        <a href="gallery.html" class="text-white/90 hover:text-white">Gallery</a>
+        <a href="properties.html" class="text-white/90 hover:text-white">Properties</a>
+        <a href="about.html" class="text-white/90 hover:text-white">About</a>
+        <a href="contact.html" class="btn-primary px-4 py-2 rounded">Contact</a>
+      </nav>
+    </div>
+    <div class="max-w-6xl mx-auto px-6 py-2 flex items-center justify-end gap-3">
+      <a class="social-icon" href="https://facebook.com" target="_blank" title="Facebook"><svg viewBox="0 0 24 24" fill="#1877F2" xmlns="http://www.w3.org/2000/svg"><path d="M22 12.07C22 6.48 17.52 2 11.93 2 6.34 2 1.86 6.48 1.86 12.07c0 4.99 3.66 9.12 8.44 9.88v-6.99H8.13v-2.89h3.17V9.05c0-3.13 1.86-4.85 4.71-4.85 1.37 0 2.8.25 2.8.25v3.07h-1.58c-1.56 0-2.04.97-2.04 1.96v2.35h3.47l-.56 2.89h-2.91v6.99c4.78-.76 8.44-4.89 8.44-9.88z"/></svg></a>
+      <a class="social-icon" href="https://twitter.com" target="_blank" title="Twitter"><svg viewBox="0 0 24 24" fill="#1DA1F2" xmlns="http://www.w3.org/2000/svg"><path d="M22 5.92c-.64.28-1.33.48-2.05.57.74-.44 1.3-1.13 1.56-1.96-.69.41-1.45.71-2.26.88C18.5 4.68 17.57 4 16.5 4c-1.66 0-3 1.34-3 3 0 .24.03.48.08.71C10.3 7.6 7.2 6.05 5 3.3c-.27.48-.43 1.03-.43 1.62 0 1.12.57 2.11 1.44 2.69-.53-.02-1.03-.16-1.47-.4v.04c0 1.56 1.11 2.86 2.58 3.15-.27.07-.55.11-.84.11-.2 0-.4-.02-.59-.06.41 1.28 1.61 2.21 3.03 2.23-1.11.86-2.5 1.37-4.02 1.37-.26 0-.52-.02-.77-.05 1.43.92 3.12 1.46 4.94 1.46 5.92 0 9.16-4.91 9.16-9.17 0-.14 0-.27-.01-.41.63-.45 1.17-1.01 1.6-1.65-.58.26-1.21.44-1.87.52z"/></svg></a>
+      <a class="social-icon" href="https://instagram.com" target="_blank" title="Instagram"><svg viewBox="0 0 24 24" fill="#E1306C" xmlns="http://www.w3.org/2000/svg"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5.5a4.5 4.5 0 1 0 .001 9.001A4.5 4.5 0 0 0 12 7.5zm6.5-.9a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z"/></svg></a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-12">
+    <section class="hero grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      <video class="hero-video" autoplay muted loop playsinline>
+        <source src="../img/galllery/WhatsApp Video 2026-04-08 at 18.52.43.mp4" type="video/mp4" />
+      </video>
+      <div class="shape s1"></div>
+      <div class="shape s2"></div>
+      <div class="hero-content">
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Find your dream property with confidence</h1>
+        <p class="mt-4 muted">Premium homes, curated listings, and dedicated agents to guide you every step.</p>
+        <div class="mt-6 flex gap-4">
+          <a href="gallery.html" class="inline-block px-6 py-3 btn-primary rounded-lg shadow cta">View Gallery</a>
+          <a href="contact.html" class="inline-block px-6 py-3 border border-white/30 text-white rounded-lg hover:bg-white/5 cta">Contact Us</a>
+        </div>
+      </div>
+      <div class="rounded-xl overflow-hidden shadow-lg animate__animated animate__zoomIn">
+        <img src="../img/galllery/site_actual.jpeg" alt="Featured property" class="w-full h-80 object-cover" data-lightbox />
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="text-2xl font-bold">Featured Listings</h2>
+      <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="bg-white rounded-xl shadow p-4">
+          <img src="../img/galllery/IMG-20251110-WA0000.jpg.jpeg" alt="Property 1" class="w-full h-48 object-cover rounded"/>
+          <h3 class="mt-4 font-semibold">Modern Apartment in the City</h3>
+          <p class="text-sm text-gray-500">2 bed • 2 bath • 1,200 sqft</p>
+        </article>
+        <article class="bg-white rounded-xl shadow p-4">
+          <img src="../img/galllery/WhatsApp Image 2026-04-08 at 18.52.43.jpeg" alt="Property 2" class="w-full h-48 object-cover rounded"/>
+          <h3 class="mt-4 font-semibold">Spacious Family Home</h3>
+          <p class="text-sm text-gray-500">4 bed • 3 bath • with garden</p>
+        </article>
+        <article class="bg-white rounded-xl shadow p-4">
+          <img src="../img/galllery/map.jpeg" alt="Property 3" class="w-full h-48 object-cover rounded"/>
+          <h3 class="mt-4 font-semibold">Prime Lot — Ready to Build</h3>
+          <p class="text-sm text-gray-500">Plot • Investment ready</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-white border-t mt-12">
+    <div class="max-w-6xl mx-auto px-6 py-6 text-sm text-gray-600">© 2026 PropertyTrust Realty</div>
+  </footer>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/lightbox.js"></script>
+</body>
+</html>
